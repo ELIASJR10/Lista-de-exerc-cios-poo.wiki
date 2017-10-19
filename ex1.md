@@ -1,5 +1,4 @@
-Welcome to the Lista-de-exerc-cios-poo wiki!
-public class Exercicio {
+public class MaiorNumero {
 	public static void main(String[] args) {
 		Scanner sc = new Scanner (System.in);
 		int valor[] = new int[4];
